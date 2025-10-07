@@ -4,7 +4,7 @@ from .models import Book, Author, Publisher, User, Order, Cart, OrderedItem
 class BookSerializer(serializers.ModelSerializer):
     class Meta:
         model = Book
-        fields = ['id', 'name', 'price', 'author', 'publisher', 'genre', 'author_name', 'publisher_name']
+        fields = ['id', 'name', 'price', 'author', 'publisher', 'genre']
 
 
 class AuthorSerializer(serializers.ModelSerializer):
